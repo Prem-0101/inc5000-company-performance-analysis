@@ -4,6 +4,10 @@ An end-to-end data analytics portfolio project using **Excel, Oracle SQL, and Po
 
 > **Dataset note:** This project analyses a historical 2014 dataset. It is an educational analysis of the records supplied with the project, not a current ranking of U.S. companies.
 
+## Power BI Dashboard Preview
+
+![Inc5000 Dashboard](Inc5000_Dashboard.png.png)
+
 ## Project overview
 
 The project examines company revenue, reported growth, workforce size, industry distribution, and geographic patterns across 5,000 company records.
